@@ -26,7 +26,10 @@ package com.test.demo.pages;
 	        password.sendKeys(pass);
 	        btnLogin.click();
 	    }
-
+	    
+	    public void test() {
+	    	System.out.println("Test method executed");
+	    }
 	    
 
 }
