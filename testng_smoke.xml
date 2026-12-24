@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="classes" name="Suite">
+  <test parallel="classes" name="Test">
+    <classes>
+      <class name="com.test.demo.DemoE2E"/>
+      <class name="com.test.demo.SauceDemo"/>
+       <class name="com.test.demo.GoogleTest"/>
+       <class name="com.test.demo.GoogleTest2"/>
+       <class name="com.test.demo.GoogleTest3"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
+
+<!-- This testng will not run parallely -->
