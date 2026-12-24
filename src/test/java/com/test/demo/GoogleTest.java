@@ -23,4 +23,6 @@ public class GoogleTest {
 		
 	}
 
+	System.out.println("Testing from sub branch");
+
 }
